@@ -1,0 +1,2 @@
+Welcome to the Attendance-Online-Offline-App wiki!
+![](https://drive.google.com/file/d/128fzbXjRHLyVxe36geC3JEoKQrrkaO2Z/view?usp=sharing)![](https://drive.google.com/file/d/1okl2cPPfz1ZAOtYcbMohg5cLWDOt0Nnf/view?usp=sharing)![](https://drive.google.com/file/d/10wUHcRMwWNhXV1pg3GeWyXB5_mCEpzNr/view?usp=sharing)
